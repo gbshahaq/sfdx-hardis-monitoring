@@ -1,20 +1,3 @@
 File,ChangeType,FileHuman,WorkingDir,PrevName,severity,severityIcon
 cleanDataServices/DataCloudGeoLocation.cleanDataService-meta.xml," ",CleanDataService DataCloudGeoLocation,M,,log,📰
-profiles/Admin.profile-meta.xml," ",Profile Admin,M,,log,📰
-profiles/Chatter Free User.profile-meta.xml," ",Profile Chatter Free User,M,,log,📰
-profiles/Chatter Moderator User.profile-meta.xml," ",Profile Chatter Moderator User,M,,log,📰
-profiles/ContractManager.profile-meta.xml," ",Profile ContractManager,M,,log,📰
-profiles/Cross Org Data Proxy User.profile-meta.xml," ",Profile Cross Org Data Proxy User,M,,log,📰
-profiles/Custom%3A Marketing Profile.profile-meta.xml," ",Profile Custom%3A Marketing Profile,M,,log,📰
-profiles/Custom%3A Sales Profile.profile-meta.xml," ",Profile Custom%3A Sales Profile,M,,log,📰
-profiles/Custom%3A Support Profile.profile-meta.xml," ",Profile Custom%3A Support Profile,M,,log,📰
-profiles/Customer Community Login User.profile-meta.xml," ",Profile Customer Community Login User,M,,log,📰
-profiles/Customer Community User.profile-meta.xml," ",Profile Customer Community User,M,,log,📰
-profiles/Helios Crew.profile-meta.xml," ",Profile Helios Crew,M,,log,📰
-profiles/MarketingProfile.profile-meta.xml," ",Profile MarketingProfile,M,,log,📰
-profiles/Partner Community Login User.profile-meta.xml," ",Profile Partner Community Login User,M,,log,📰
-profiles/Partner Community User.profile-meta.xml," ",Profile Partner Community User,M,,log,📰
-profiles/Read Only.profile-meta.xml," ",Profile Read Only,M,,log,📰
-profiles/SolutionManager.profile-meta.xml," ",Profile SolutionManager,M,,log,📰
-profiles/Standard.profile-meta.xml," ",Profile Standard,M,,log,📰
 scontrols/Feed.scf," ",Scontrol Feed,M,,log,📰
