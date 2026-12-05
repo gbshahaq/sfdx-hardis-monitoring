@@ -1,3 +1,12 @@
 File,ChangeType,FileHuman,WorkingDir,PrevName,severity,severityIcon
 cleanDataServices/DataCloudGeoLocation.cleanDataService-meta.xml," ",CleanDataService DataCloudGeoLocation,M,,log,📰
+profiles/Admin.profile-meta.xml," ",Profile Admin,M,,log,📰
 scontrols/Feed.scf," ",Scontrol Feed,M,,log,📰
+settings/Analytics.settings-meta.xml," ",Settings Analytics,M,,log,📰
+settings/ServiceItsmIntelligenceUdd.settings-meta.xml," ",Settings ServiceItsmIntelligenceUdd,M,,log,📰
+settings/TransactableMarketplacePrivateOffer.settings-meta.xml," ",Settings TransactableMarketplacePrivateOffer,M,,log,📰
+settings/UserManagement.settings-meta.xml," ",Settings UserManagement,M,,log,📰
+sharingRules/DevopsManifest.sharingRules-meta.xml,A,SharingTerritoryRule DevopsManifest.sharingRules-meta.xml,,,log,📰
+sharingRules/UnstructuredStorageSpace.sharingRules-meta.xml,A,SharingTerritoryRule UnstructuredStorageSpace.sharingRules-meta.xml,,,log,📰
+manifest/package-all-org-items.xml," ",manifest/package-all-org-items.xml,M,,log,📰
+manifest/package-backup-items.xml," ",manifest/package-backup-items.xml,M,,log,📰

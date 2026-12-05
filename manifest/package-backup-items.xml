@@ -696,6 +696,7 @@
         <members>DelegatedAccount</members>
         <members>DevopsActivityLog</members>
         <members>DevopsEnvironment</members>
+        <members>DevopsManifest</members>
         <members>DevopsPipeline</members>
         <members>DevopsPipelineStageTrigger</members>
         <members>DevopsProject</members>
@@ -759,6 +760,7 @@
         <members>StreamingChannel</members>
         <members>TableauHostMapping</members>
         <members>TodayGoal</members>
+        <members>UnstructuredStorageSpace</members>
         <members>User</members>
         <members>UserAppMenuCustomization</members>
         <members>UserDevopsPreference</members>

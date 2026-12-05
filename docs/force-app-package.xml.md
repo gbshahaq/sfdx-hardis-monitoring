@@ -9,7 +9,7 @@ Package.xml generated from content of SFDX package force-app (folder force-app)
 
 <div id="jstree-container"></div>
 
-Metadatas: 837
+Metadatas: 839
 
 <details><summary>ApexClass (6)</summary>
 
@@ -972,7 +972,7 @@ Metadatas: 837
 
 </details>
 
-<details><summary>SharingRules (106)</summary>
+<details><summary>SharingRules (108)</summary>
 
 
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">Account</a><br/>
@@ -1010,6 +1010,7 @@ Metadatas: 837
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DelegatedAccount</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsActivityLog</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsEnvironment</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsManifest</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsPipeline</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsPipelineStageTrigger</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsProject</a><br/>
@@ -1073,6 +1074,7 @@ Metadatas: 837
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">StreamingChannel</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">TableauHostMapping</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">TodayGoal</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">UnstructuredStorageSpace</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">User</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">UserAppMenuCustomization</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">UserDevopsPreference</a><br/>

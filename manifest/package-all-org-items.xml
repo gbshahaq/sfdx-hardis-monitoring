@@ -171,6 +171,7 @@
         <members>DevopsEnvDeployment</members>
         <members>DevopsEnvDeploymentMbr</members>
         <members>DevopsEnvironment</members>
+        <members>DevopsManifest</members>
         <members>DevopsPipeline</members>
         <members>DevopsPipelineEnvironment</members>
         <members>DevopsPipelineStage</members>
@@ -282,6 +283,8 @@
         <members>Task</members>
         <members>Topic</members>
         <members>TopicAssignment</members>
+        <members>UnstructuredStorageSpace</members>
+        <members>UnstructuredStorageSpaceLayer</members>
         <members>User</members>
         <members>UserDevopsPreference</members>
         <members>UserExternalCredential</members>
@@ -1130,6 +1133,7 @@
         <members>DelegatedAccount</members>
         <members>DevopsActivityLog</members>
         <members>DevopsEnvironment</members>
+        <members>DevopsManifest</members>
         <members>DevopsPipeline</members>
         <members>DevopsPipelineStageTrigger</members>
         <members>DevopsProject</members>
@@ -1193,6 +1197,7 @@
         <members>StreamingChannel</members>
         <members>TableauHostMapping</members>
         <members>TodayGoal</members>
+        <members>UnstructuredStorageSpace</members>
         <members>User</members>
         <members>UserAppMenuCustomization</members>
         <members>UserDevopsPreference</members>

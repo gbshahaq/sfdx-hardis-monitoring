@@ -9,7 +9,7 @@ Contains the entire list of metadatas that are present in the monitored org (not
 
 <div id="jstree-container"></div>
 
-Metadatas: 1109
+Metadatas: 1114
 
 <details><summary>ApexClass (6)</summary>
 
@@ -165,7 +165,7 @@ Metadatas: 1109
 
 </details>
 
-<details><summary>CustomObject (165)</summary>
+<details><summary>CustomObject (168)</summary>
 
 
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">Account</a><br/>
@@ -214,6 +214,7 @@ Metadatas: 1109
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsEnvDeployment</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsEnvDeploymentMbr</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsEnvironment</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsManifest</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsPipeline</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsPipelineEnvironment</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">DevopsPipelineStage</a><br/>
@@ -325,6 +326,8 @@ Metadatas: 1109
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">Task</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">Topic</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">TopicAssignment</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">UnstructuredStorageSpace</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">UnstructuredStorageSpaceLayer</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">User</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">UserDevopsPreference</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/ObjectManager//Details/view" target="_blank">UserExternalCredential</a><br/>
@@ -1261,7 +1264,7 @@ Metadatas: 1109
 
 </details>
 
-<details><summary>SharingRules (106)</summary>
+<details><summary>SharingRules (108)</summary>
 
 
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">Account</a><br/>
@@ -1299,6 +1302,7 @@ Metadatas: 1109
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DelegatedAccount</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsActivityLog</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsEnvironment</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsManifest</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsPipeline</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsPipelineStageTrigger</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">DevopsProject</a><br/>
@@ -1362,6 +1366,7 @@ Metadatas: 1109
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">StreamingChannel</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">TableauHostMapping</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">TodayGoal</a><br/>
+  • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">UnstructuredStorageSpace</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">User</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">UserAppMenuCustomization</a><br/>
   • <a href="https://d700000009o68eae-dev-ed.my.salesforce.com/lightning/setup/SharingRules/home" target="_blank">UserDevopsPreference</a><br/>
